@@ -51,7 +51,7 @@ To automate the labeling of new matches, we trained a **Random Forest** classifi
 
 ## 📰 News & Recognition
 
-- **Sports Tech Nation (STN) 2024**: We were invited to present our research at the largest sportech event in Munich (Dec 2024). [Read press article highlighting our work](https://sport.le360.ma/esport/cinq-startups-marocaines-se-distinguent-au-sports-tech-nation-2024-a-munich_366E235YUFA47OJ4GIXGU2B6PU/)
+- **Sports Tech Nation (STN) 2024**: We were invited to present our research at the largest sportech event in Munich (Dec 2024). [Read press article highlighting our work](https://sport.le360.ma/esport/cinq-startups-marocaines-se-distinguent-au-sports-tech-nation-2024-a-munich_366E235YUFA47OJ4GIXGU2B6PU/).
 - **Collaboration with Google DeepMind**: Methodology discussed with **Petar Veličković** (Senior Research Scientist, Google DeepMind), lead author of *TacticAI: an AI assistant for football tactics* (Nature, 2024). [Read the TacticAI paper](https://www.nature.com/articles/s41467-024-45965-x).
 
 ## 👥 Contributors
